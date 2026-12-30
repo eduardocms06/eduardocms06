@@ -5,10 +5,10 @@
 **AI Undergraduate · Python Automation & Data**  
 Catalão, GO, Brazil
 
-[![English](https://shields.io)](#english)
-[![Português](https://shields.io)](#português)
+[![English](https://flagcdn.com) English](#english) • [![Português](https://flagcdn.com) Português](#português)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://www.linkedin.com/in/eduardo-camargo-martins-)
+
+[![LinkedIn](https://demolab.com)](https://www.linkedin.com/in/eduardo-camargo-martins-)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:eduardocatalaocamargo@gmail.com)
 
 
@@ -24,9 +24,18 @@ Currently deepening my foundation in **Data**, focusing on **Pandas**, SQL, and 
 
 ### Tech Stack
 
-- **Languages & Data:** Python · SQL · MySQL · Excel
-- **AI & Backend:** FastAPI · Ollama
-- **Tools:** Git
+- **Languages & Data:** 
+  ![Python](https://shields.io)
+  ![SQL](https://demolab.com)
+  ![MySQL](https://shields.io)
+  ![Excel](https://demolab.com)
+
+- **AI & Backend:**
+  ![FastAPI](https://shields.io)
+  ![Ollama](https://shields.io)
+
+- **Tools:**
+  ![Git](https://shields.io)
 
 ### Featured Projects
 
@@ -54,9 +63,19 @@ Atualmente aprofundo meus estudos em **Dados**, com foco em **Pandas**, SQL e bi
 
 ### Stack Técnica
 
-- **Linguagens & Dados:** Python · SQL · MySQL · Excel
-- **IA & Backend:** FastAPI · Ollama
-- **Ferramentas:** Git
+- **Linguagens & Dados:**
+  ![Python](https://shields.io)
+  ![SQL](https://demolab.com)
+  ![MySQL](https://shields.io)
+  ![Excel](https://demolab.com)
+
+- **IA & Backend:** 
+  ![FastAPI](https://shields.io)
+  ![Ollama](https://shields.io)
+
+
+- **Ferramentas:**
+  ![Git](https://shields.io)
 
 ### Projetos em Destaque
 
