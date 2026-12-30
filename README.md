@@ -2,17 +2,28 @@
 
 # Eduardo Camargo Martins
 
-**AI Undergraduate · Python Automation & Data**  
+**AI Undergraduate • Python Automation & Data**  
 Catalão, GO, Brazil
 
-[![English](https://flagcdn.com/16x12/us.png) English](#english) • [![Português](https://flagcdn.com) Português](#português)
+<a href="#english">
+  <img src="https://flagcdn.com" alt="English" /> English
+</a>
+ • 
+<a href="#português">
+  <img src="https://flagcdn.com" alt="Português" /> Português
+</a>
 
+<br><br>
 
-[![LinkedIn](https://demolab.com)](https://www.linkedin.com/in/eduardo-camargo-martins-)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:eduardocatalaocamargo@gmail.com)
-
+<a href="https://www.linkedin.com/in/eduardo-camargo-martins-">
+  <img src="https://demolab.com" alt="LinkedIn" />
+</a>
+<a href="mailto:eduardocatalaocamargo@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+</a>
 
 </div>
+
 
 ---
 
