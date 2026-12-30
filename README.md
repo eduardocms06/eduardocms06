@@ -8,7 +8,7 @@ Catalão, GO, Brazil
 [![English](https://flagcdn.com/16x12/us.png) English](#english) • [![Português](https://flagcdn.com/16x12/br.png) Português](#português)
 
 
-[![LinkedIn](https://demolab.com)](https://www.linkedin.com/in/eduardo-camargo-martins-)
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/eduardo-camargo-martins-)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:eduardocatalaocamargo@gmail.com)
 
 
