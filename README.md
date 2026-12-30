@@ -7,8 +7,9 @@ Catalão, GO, Brazil
 
 [🇺🇸 English](#english) · [🇧🇷 Português](#português)
 
-[https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://www.linkedin.com/in/eduardo-camargo-martins-)
-[https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white](mailto:eduardocatalaocamargo@gmail.com)
+[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/eduardo-camargo-martins-)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:eduardocatalaocamargo@gmail.com)
+
 
 </div>
 
