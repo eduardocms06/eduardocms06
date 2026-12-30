@@ -5,7 +5,7 @@
 **AI Undergraduate · Python Automation & Data**  
 Catalão, GO, Brazil
 
-[![English](https://flagcdn.com) English](#english) • [![Português](https://flagcdn.com) Português](#português)
+[![English](https://flagcdn.com/16x12/us.png) English](#english) • [![Português](https://flagcdn.com) Português](#português)
 
 
 [![LinkedIn](https://demolab.com)](https://www.linkedin.com/in/eduardo-camargo-martins-)
