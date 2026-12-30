@@ -26,17 +26,17 @@ Currently deepening my foundation in **Data**, focusing on **Pandas**, SQL, and 
 ### Tech Stack
 
 - **Languages & Data:** 
-  ![Python](https://shields.io)
-  ![SQL](https://demolab.com)
-  ![MySQL](https://shields.io)
-  ![Excel](https://demolab.com)
+  ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+  ![SQL](https://custom-icon-badges.demolab.com/badge/SQL-025E8C?style=flat-square&logo=database&logoColor=white)
+  ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+  ![Excel](https://custom-icon-badges.demolab.com/badge/Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white)
 
 - **AI & Backend:**
-  ![FastAPI](https://shields.io)
-  ![Ollama](https://shields.io)
+  ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+  ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 
 - **Tools:**
-  ![Git](https://shields.io)
+  ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ### Featured Projects
 
